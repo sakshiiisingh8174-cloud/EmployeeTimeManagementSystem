@@ -1,0 +1,9 @@
+target/
+*.class
+*.db
+*.db-wal
+*.db-shm
+time-report-*.csv
+time-report-*.html
+time-report-*.json
+time-report-*.txt
